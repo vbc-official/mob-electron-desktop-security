@@ -1,0 +1,17 @@
+{
+  "name": "mob-electron-desktop-security",
+  "displayName": "Hardening Electron Desktop Apps with Context Isolation and Auto-Update (Gia cố Bảo mật Ứng dụng Desktop Electron với Context Isolation và Auto-Update)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/mob-electron-desktop-security",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Hardening Electron Desktop Apps with Context Isolation and Auto-Update | Gia cố Bảo mật Ứng dụng Desktop Electron với Context Isolation và Auto-Update - Bảo mật ứng dụng desktop",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply mob-electron-desktop-security (Gia cố Bảo mật Ứng dụng Desktop Electron với Context Isolation và Auto-Update) to my current task",
+    "Validate inputs and checklist for mob-electron-desktop-security"
+  ]
+}
